@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latihan 54 Bootsrap Form dan Modal Pop Up</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+</head>
+<body>
+    <div class="container text-center mt-5">
+        <button type="button" class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#loginModal">
+            Klik untuk Login
+        </button>
+    </div>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel"> Fomulir Login </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailinput" class="form-label"> Alamat Email</label>
+                            <input type="email" class="form-control" id="emailinput" placeholder="nama@email.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordinput" class="form-label"> Password</label>
+                            <input type="password" class="form-control" id="passwordinput">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberCheck">
+                            <label class="form-check-label" for="rememberCheck"> Ingat Saya</label>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"> Tutup </button>
+                    <button type="button" class="btn btn-primary"> Login </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="JS/bootstrap.min.js"></script>
+</body>
+</html>
+
+
+
+
+                <div class="col-md-6"> 
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-light"> Statistik Pengguna</div>
+                        <div class="card-body">
+                            <h5 class="card-title">1,200 Pengguna</h5>
+                            <p class="card-text"> Total pengguna terdaftar di sistem </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="col-md-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-light"> Statistik Pesanan</div>
+                        <div class="card-body">
+                        <h5 class="card-title">450 Pesanan Baru</h5>
+                        <p class="card-text"> Total pesanan dalam bulan ini </p>
+                        </div>
+                    </div>
+                </div>

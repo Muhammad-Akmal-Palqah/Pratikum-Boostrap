@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Studi Kasus Boostrap 1 </title>
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#"> Admin Panel </a>
+                <button class="navbar-toggler" type="button" data-bs-toggler="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle Navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#"> Profil </a></li>
+                        <li class="nav-item"><a class="nav-link" href="#"> Logout </a></li>
+                    </ul>
+                </div>
+            </div>
+         </nav>
+    </header>
+  
+
+   <div class="container-fluid">
+        <div class="row">
+            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse">
+            <div class="position-sticky pt-3">
+                <h3> Menu utama </h3>
+                <ul class="nav flex-column">
+                    <li class="nav-item"><a class="nav-link" href="#"> Dashboard </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"> Laporan </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"> Pengguna </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"> Pengaturan </a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+            <div class="row g-4 mb-5">
+
+                <div class="position-sticky pt-3 "></div>
+                <h2> Selamat Datang, Admin </h2>
+                 <p>ini adalah halaman utama dashboard anda</p>
+
+                
+                <div class="col-md-6"> 
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-light"> Statistik Pengguna</div>
+                        <div class="card-body">
+                            <h5 class="card-title">1,200 Pengguna</h5>
+                            <p class="card-text"> Total pengguna terdaftar di sistem </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="col-md-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-light">Penjualan</div>
+                        <div class="card-body">
+                        <h5 class="card-title"> Rp 50.000.00</h5>
+                        <p class="card-text"> Total penjualan bulan ini </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class=" mt-auto py-3 bg-white border-top ">
+                <div class="container-fluid">
+                    <p class="m-0 text-center text-black"> Copyright &copy; 2025 Muhammad Akmal pakqah</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+        
+
+    <script src="../JS/bootstrap.min.js"></script>
+</body>
+</html>
